@@ -1,0 +1,250 @@
+@model PagedResult<Product>
+@{
+    ViewBag.Title = "Trang chủ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- Hero Section -->
+<div class="bg-light rounded-3 p-5 mb-4">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h1 class="display-4 fw-bold">Chào mừng đến VVT Shop</h1>
+            <p class="lead text-muted">Khám phá hàng ngàn sản phẩm chất lượng với giá cả hợp lý</p>
+            <a href="/Home/Search" class="btn btn-primary btn-lg">
+                <i class="bi bi-bag"></i> Mua sắm ngay
+            </a>
+        </div>
+        <div class="col-lg-6 text-center">
+            <i class="bi bi-shop display-1 text-primary"></i>
+        </div>
+    </div>
+</div>
+
+<!-- Search Section -->
+<div class="card mb-4">
+    <div class="card-body">
+        <form id="searchForm" class="row g-3">
+            <div class="col-md-4">
+                <input type="text" name="searchValue" id="searchValue" class="form-control" placeholder="Tìm kiếm sản phẩm..." value="@ViewBag.SearchValue">
+            </div>
+            <div class="col-md-3">
+                <select name="categoryID" id="categoryID" class="form-select">
+                    <option value="0">-- Tất cả loại hàng --</option>
+                    @if (ViewBag.Categories != null)
+                    {
+                        foreach (var category in ViewBag.Categories.DataItems)
+                        {
+                            <option value="@category.CategoryID" selected="@(ViewBag.CategoryID == category.CategoryID)">
+                                @category.CategoryName
+                            </option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="col-md-2">
+                <input type="number" name="minPrice" id="minPrice" class="form-control" placeholder="Giá từ" value="@(ViewBag.MinPrice > 0 ? ViewBag.MinPrice : "")">
+            </div>
+            <div class="col-md-2">
+                <input type="number" name="maxPrice" id="maxPrice" class="form-control" placeholder="Giá đến" value="@(ViewBag.MaxPrice > 0 ? ViewBag.MaxPrice : "")">
+            </div>
+            <div class="col-md-1">
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Products Grid -->
+<div id="productsContainer">
+    <div class="mb-2 text-muted">
+        Có <strong id="totalCount">@Model.RowCount.ToString("N0")</strong> sản phẩm
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-4 g-4" id="productsGrid">
+        @foreach (var item in Model.DataItems)
+        {
+            <div class="col product-item" data-product-id="@item.ProductID">
+                <div class="card h-100 product-card">
+                    @if (!string.IsNullOrWhiteSpace(item.Photo))
+                    {
+                        <img src="~/images/products/@item.Photo" class="card-img-top" alt="@item.ProductName" style="height: 200px; object-fit: cover;">
+                    }
+                    else
+                    {
+                        <div class="card-img-top d-flex align-items-center justify-content-center bg-light" style="height: 200px;">
+                            <i class="bi bi-image text-muted" style="font-size: 4rem;"></i>
+                        </div>
+                    }
+                    <div class="card-body">
+                        <h5 class="card-title text-truncate" title="@item.ProductName">@item.ProductName</h5>
+                        <p class="card-text text-muted small">@item.Unit</p>
+                        <p class="card-text fw-bold text-danger fs-5">@item.Price.ToString("N0") đ</p>
+                        @if (item.IsSelling)
+                        {
+                            <span class="badge bg-success">Còn hàng</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Hết hàng</span>
+                        }
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <div class="d-grid gap-2">
+                            <a href="/Product/Detail/@item.ProductID" class="btn btn-outline-primary">
+                                <i class="bi bi-eye"></i> Xem chi tiết
+                            </a>
+                            @if (item.IsSelling)
+                            {
+                                <button class="btn btn-primary" onclick="addToCart(@item.ProductID)">
+                                    <i class="bi bi-cart-plus"></i> Thêm vào giỏ
+                                </button>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- Pagination -->
+    <div id="paginationContainer"></div>
+</div>
+
+<!-- Loading Indicator -->
+<div id="loadingSpinner" class="text-center py-5" style="display: none;">
+    <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading...</span>
+    </div>
+    <p class="mt-2 text-muted">Đang tải...</p>
+</div>
+
+@section Scripts {
+    <script>
+        var currentPage = @Model.Page;
+        
+        function searchProducts(page = 1) {
+            var searchValue = document.getElementById('searchValue').value || '';
+            var categoryID = document.getElementById('categoryID').value || '0';
+            var minPrice = document.getElementById('minPrice').value || '0';
+            var maxPrice = document.getElementById('maxPrice').value || '0';
+            
+            document.getElementById('loadingSpinner').style.display = 'block';
+            document.getElementById('productsContainer').style.opacity = '0.5';
+            
+            var url = `/Home/SearchProducts?page=${page}&searchValue=${encodeURIComponent(searchValue)}&categoryID=${categoryID}&minPrice=${minPrice}&maxPrice=${maxPrice}`;
+            
+            fetch(url)
+                .then(response => response.json())
+                .then(data => {
+                    updateProductsGrid(data);
+                    currentPage = page;
+                    document.getElementById('loadingSpinner').style.display = 'none';
+                    document.getElementById('productsContainer').style.opacity = '1';
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    document.getElementById('loadingSpinner').style.display = 'none';
+                    document.getElementById('productsContainer').style.opacity = '1';
+                    alert('Có lỗi xảy ra khi tải sản phẩm');
+                });
+        }
+        
+        function updateProductsGrid(data) {
+            document.getElementById('totalCount').textContent = data.rowCount.toLocaleString('vi-VN');
+            
+            var grid = document.getElementById('productsGrid');
+            grid.innerHTML = '';
+            
+            if (data.dataItems && data.dataItems.length > 0) {
+                data.dataItems.forEach(item => {
+                    var photoHtml = item.photo 
+                        ? `<img src="/images/products/${item.photo}" class="card-img-top" alt="${item.productName}" style="height: 200px; object-fit: cover;">`
+                        : `<div class="card-img-top d-flex align-items-center justify-content-center bg-light" style="height: 200px;"><i class="bi bi-image text-muted" style="font-size: 4rem;"></i></div>`;
+                    
+                    var badgeHtml = item.isSelling 
+                        ? '<span class="badge bg-success">Còn hàng</span>'
+                        : '<span class="badge bg-secondary">Hết hàng</span>';
+                    
+                    var buttonHtml = item.isSelling
+                        ? `<button class="btn btn-primary" onclick="addToCart(${item.productID})"><i class="bi bi-cart-plus"></i> Thêm vào giỏ</button>`
+                        : '';
+                    
+                    grid.innerHTML += `
+                        <div class="col product-item" data-product-id="${item.productID}">
+                            <div class="card h-100 product-card">
+                                ${photoHtml}
+                                <div class="card-body">
+                                    <h5 class="card-title text-truncate" title="${item.productName}">${item.productName}</h5>
+                                    <p class="card-text text-muted small">${item.unit}</p>
+                                    <p class="card-text fw-bold text-danger fs-5">${item.price.toLocaleString('vi-VN')} đ</p>
+                                    ${badgeHtml}
+                                </div>
+                                <div class="card-footer bg-white border-top-0">
+                                    <div class="d-grid gap-2">
+                                        <a href="/Product/Detail/${item.productID}" class="btn btn-outline-primary">
+                                            <i class="bi bi-eye"></i> Xem chi tiết
+                                        </a>
+                                        ${buttonHtml}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+            } else {
+                grid.innerHTML = `
+                    <div class="col-12 text-center py-5">
+                        <i class="bi bi-search text-muted" style="font-size: 5rem;"></i>
+                        <h3 class="text-muted mt-3">Không tìm thấy sản phẩm nào</h3>
+                    </div>
+                `;
+            }
+            
+            updatePagination(data.page, data.pageCount);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function updatePagination(currentPage, pageCount) {
+            var container = document.getElementById('paginationContainer');
+            if (pageCount <= 1) { container.innerHTML = ''; return; }
+            
+            var html = '<nav class="mt-4"><ul class="pagination justify-content-center">';
+            
+            if (currentPage > 1) {
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchProducts(${currentPage - 1})">Trước</a></li>`;
+            }
+            
+            var startPage = Math.max(1, currentPage - 2);
+            var endPage = Math.min(pageCount, currentPage + 2);
+            
+            if (startPage > 1) {
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchProducts(1)">1</a></li>`;
+                if (startPage > 2) html += `<li class="page-item disabled"><span class="page-link">...</span></li>`;
+            }
+            
+            for (var i = startPage; i <= endPage; i++) {
+                var activeClass = i === currentPage ? 'active' : '';
+                html += `<li class="page-item ${activeClass}"><a class="page-link" href="javascript:void(0)" onclick="searchProducts(${i})">${i}</a></li>`;
+            }
+            
+            if (endPage < pageCount) {
+                if (endPage < pageCount - 1) html += `<li class="page-item disabled"><span class="page-link">...</span></li>`;
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchProducts(${pageCount})">${pageCount}</a></li>`;
+            }
+            
+            if (currentPage < pageCount) {
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchProducts(${currentPage + 1})">Sau</a></li>`;
+            }
+            
+            html += '</ul></nav>';
+            container.innerHTML = html;
+        }
+        
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            searchProducts(1);
+        });
+    </script>
+}

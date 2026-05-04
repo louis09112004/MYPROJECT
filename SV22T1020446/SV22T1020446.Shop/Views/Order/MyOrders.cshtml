@@ -1,0 +1,189 @@
+@model OrderSearchInput
+@{
+    ViewBag.Title = "Đơn hàng của tôi";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4"><i class="bi bi-receipt"></i> Đơn hàng của tôi</h2>
+
+<!-- Search Form -->
+<div class="card mb-4">
+    <div class="card-body">
+        <form id="searchForm" class="row g-3">
+            <div class="col-md-3">
+                <label class="form-label">Từ khóa</label>
+                <input type="text" name="searchValue" id="searchValue" class="form-control" 
+                       value="@Model.SearchValue" placeholder="Mã đơn hàng...">
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">Trạng thái</label>
+                <select name="status" id="status" class="form-select">
+                    <option value="0">-- Tất cả --</option>
+                    <option value="1" selected="@(Model.Status == (OrderStatusEnum)1)">Chờ xử lý</option>
+                    <option value="2" selected="@(Model.Status == (OrderStatusEnum)2)">Đã chấp nhận</option>
+                    <option value="3" selected="@(Model.Status == (OrderStatusEnum)3)">Đang giao</option>
+                    <option value="4" selected="@(Model.Status == (OrderStatusEnum)4)">Hoàn thành</option>
+                    <option value="5" selected="@(Model.Status == (OrderStatusEnum)5)">Bị từ chối</option>
+                    <option value="6" selected="@(Model.Status == (OrderStatusEnum)6)">Đã hủy</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label">Từ ngày</label>
+                <input type="date" name="dateFrom" id="dateFrom" class="form-control" value="@Model.DateFrom?.ToString("yyyy-MM-dd")">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label">Đến ngày</label>
+                <input type="date" name="dateTo" id="dateTo" class="form-control" value="@Model.DateTo?.ToString("yyyy-MM-dd")">
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="bi bi-search"></i> Tìm kiếm
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Orders Result Container -->
+<div id="ordersContainer">
+    <div id="ordersContent"></div>
+</div>
+
+<!-- Empty State -->
+<div id="emptyState" class="text-center py-5" style="display: none;">
+    <i class="bi bi-receipt text-muted" style="font-size: 5rem;"></i>
+    <h3 class="text-muted mt-3">Không có đơn hàng nào</h3>
+    <a href="/Home/Search" class="btn btn-primary">
+        <i class="bi bi-bag"></i> Bắt đầu mua sắm
+    </a>
+</div>
+
+<!-- Loading Indicator -->
+<div id="loadingSpinner" class="text-center py-5" style="display: none;">
+    <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading...</span>
+    </div>
+    <p class="mt-2 text-muted">Đang tải...</p>
+</div>
+
+@section Scripts {
+    <script>
+        var currentPage = 1;
+        
+        function searchOrders(page = 1) {
+            var searchValue = document.getElementById('searchValue').value || '';
+            var status = document.getElementById('status').value || '0';
+            var dateFrom = document.getElementById('dateFrom').value || '';
+            var dateTo = document.getElementById('dateTo').value || '';
+            
+            document.getElementById('loadingSpinner').style.display = 'block';
+            
+            var url = `/Order/SearchOrdersJson?page=${page}&searchValue=${encodeURIComponent(searchValue)}&status=${status}&dateFrom=${encodeURIComponent(dateFrom)}&dateTo=${encodeURIComponent(dateTo)}`;
+            
+            fetch(url)
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('loadingSpinner').style.display = 'none';
+                    if (data.success === false) {
+                        alert(data.message || 'Có lỗi xảy ra');
+                        return;
+                    }
+                    updateOrdersGrid(data);
+                    currentPage = page;
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    document.getElementById('loadingSpinner').style.display = 'none';
+                    alert('Có lỗi xảy ra khi tải đơn hàng');
+                });
+        }
+        
+        function updateOrdersGrid(data) {
+            var hasOrders = data.dataItems && data.dataItems.length > 0;
+            
+            document.getElementById('ordersContainer').style.display = hasOrders ? 'block' : 'none';
+            document.getElementById('emptyState').style.display = hasOrders ? 'none' : 'block';
+            
+            if (!hasOrders) return;
+            
+            var content = document.getElementById('ordersContent');
+            content.innerHTML = `
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Mã đơn hàng</th>
+                                <th>Ngày đặt</th>
+                                <th>Trạng thái</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${data.dataItems.map(item => `
+                                <tr>
+                                    <td><strong class="text-primary">#${item.orderID}</strong></td>
+                                    <td>${item.orderTime}</td>
+                                    <td><span class="badge ${item.statusClass}">${item.statusText}</span></td>
+                                    <td>
+                                        <a href="/Order/OrderDetail/${item.orderID}" class="btn btn-sm btn-outline-primary">
+                                            <i class="bi bi-eye"></i> Chi tiết
+                                        </a>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>
+                <div id="paginationContainer">
+                    ${generatePagination(data.page, data.pageCount)}
+                </div>
+            `;
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function generatePagination(currentPage, pageCount) {
+            if (pageCount <= 1) return '';
+            
+            var html = '<nav class="mt-4"><ul class="pagination justify-content-center">';
+            
+            if (currentPage > 1) {
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchOrders(${currentPage - 1})">Trước</a></li>`;
+            }
+            
+            var startPage = Math.max(1, currentPage - 2);
+            var endPage = Math.min(pageCount, currentPage + 2);
+            
+            if (startPage > 1) {
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchOrders(1)">1</a></li>`;
+                if (startPage > 2) html += `<li class="page-item disabled"><span class="page-link">...</span></li>`;
+            }
+            
+            for (var i = startPage; i <= endPage; i++) {
+                var activeClass = i === currentPage ? 'active' : '';
+                html += `<li class="page-item ${activeClass}"><a class="page-link" href="javascript:void(0)" onclick="searchOrders(${i})">${i}</a></li>`;
+            }
+            
+            if (endPage < pageCount) {
+                if (endPage < pageCount - 1) html += `<li class="page-item disabled"><span class="page-link">...</span></li>`;
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchOrders(${pageCount})">${pageCount}</a></li>`;
+            }
+            
+            if (currentPage < pageCount) {
+                html += `<li class="page-item"><a class="page-link" href="javascript:void(0)" onclick="searchOrders(${currentPage + 1})">Sau</a></li>`;
+            }
+            
+            html += '</ul></nav>';
+            return html;
+        }
+        
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            searchOrders(1);
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            searchOrders(1);
+        });
+    </script>
+}

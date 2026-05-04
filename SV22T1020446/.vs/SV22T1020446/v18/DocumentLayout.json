@@ -1,0 +1,817 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.admin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|solutionrelative:sv22t1020446.admin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.admin\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|solutionrelative:sv22t1020446.admin\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.admin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|solutionrelative:sv22t1020446.admin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.admin\\sv22t1020446.admin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4848EA1-BA63-4B03-8491-ADF07C5D6D7F}|SV22T1020446.Admin\\SV22T1020446.Admin.csproj|solutionrelative:sv22t1020446.admin\\sv22t1020446.admin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A2B3C4-D5E6-7890-1234-56789ABCDEF0}|SV22T1020446.Shop\\SV22T1020446.Shop.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.shop\\sv22t1020446.shop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C1A2B3C4-D5E6-7890-1234-56789ABCDEF0}|SV22T1020446.Shop\\SV22T1020446.Shop.csproj|solutionrelative:sv22t1020446.shop\\sv22t1020446.shop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\catalogdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\catalogdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\security\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\security\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\orderviewinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\orderviewinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\orderstatusextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\orderstatusextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\orderstatusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\orderstatusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\ordersearchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\ordersearchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\ordersearchinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\ordersearchinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\orderdetailviewinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\orderdetailviewinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\sales\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\sales\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\partner\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\partner\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\partner\\shipper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\partner\\shipper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\partner\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\partner\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\hr\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\hr\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\datadictionary\\province.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\datadictionary\\province.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\common\\paginationsearchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\common\\paginationsearchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\common\\pageitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\common\\pageitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\common\\pagedresultbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\common\\pagedresultbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\catalog\\productsearchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\catalog\\productsearchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\catalog\\productphoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\catalog\\productphoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\catalog\\productattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\catalog\\productattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\catalog\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\catalog\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.models\\catalog\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3B0CCD-9AD2-4633-8F3B-54F4BA32F597}|SV22T1020446.Models\\SV22T1020446.Models.csproj|solutionrelative:sv22t1020446.models\\catalog\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\sqlserver\\provincerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\sqlserver\\provincerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\sqlserver\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\sqlserver\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\sqlserver\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\sqlserver\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\sqlserver\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\sqlserver\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\sqlserver\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\sqlserver\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\iuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\iuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\idatadictionaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\idatadictionaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.datalayers\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9424A19B-1376-4B85-90D8-AE106ABF0D7B}|SV22T1020446.DataLayers\\SV22T1020446.DataLayers.csproj|solutionrelative:sv22t1020446.datalayers\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\securitydataserer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\securitydataserer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\salesdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\salesdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\partnerdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\partnerdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\hrdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\hrdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\dictionarydataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\dictionarydataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.businesslayers\\sv22t1020446.businesslayers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2F5F2D6-DDB6-4A9D-B99E-CC971183837B}|SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj|solutionrelative:sv22t1020446.businesslayers\\sv22t1020446.businesslayers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A2B3C4-D5E6-7890-1234-56789ABCDEF0}|SV22T1020446.Shop\\SV22T1020446.Shop.csproj|c:\\users\\thienchymto\\downloads\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446\\sv22t1020446.shop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A2B3C4-D5E6-7890-1234-56789ABCDEF0}|SV22T1020446.Shop\\SV22T1020446.Shop.csproj|solutionrelative:sv22t1020446.shop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SV22T1020446.Admin\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "SV22T1020446.Admin\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T05:16:39.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "SV22T1020446.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "SV22T1020446.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T05:16:37.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\Program.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Admin\\Program.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\Program.cs",
+              "RelativeToolTip": "SV22T1020446.Admin\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:16:25.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserAccount.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Security\\UserAccount.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Security\\UserAccount.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Security\\UserAccount.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Security\\UserAccount.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:15:15.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderViewInfo.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderViewInfo.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderViewInfo.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderViewInfo.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderViewInfo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:14:45.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CatalogDataService.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\CatalogDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\CatalogDataService.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\CatalogDataService.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\CatalogDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:35:01.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\Configuration.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\Configuration.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\Configuration.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:35:05.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SV22T1020446.Admin.csproj",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\SV22T1020446.Admin.csproj",
+              "RelativeDocumentMoniker": "SV22T1020446.Admin\\SV22T1020446.Admin.csproj",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Admin\\SV22T1020446.Admin.csproj",
+              "RelativeToolTip": "SV22T1020446.Admin\\SV22T1020446.Admin.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T04:54:45.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SV22T1020446.Shop.csproj",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Shop\\SV22T1020446.Shop.csproj",
+              "RelativeDocumentMoniker": "SV22T1020446.Shop\\SV22T1020446.Shop.csproj",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Shop\\SV22T1020446.Shop.csproj",
+              "RelativeToolTip": "SV22T1020446.Shop\\SV22T1020446.Shop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T04:54:47.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderStatusExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderStatusExtensions.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderStatusExtensions.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderStatusExtensions.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderStatusExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:14:13.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderStatusEnum.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderStatusEnum.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderStatusEnum.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderStatusEnum.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderStatusEnum.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:13:50.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderSearchInput.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderSearchInput.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderSearchInput.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderSearchInput.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderSearchInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:13:24.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderSearchInfo.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderSearchInfo.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderSearchInfo.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderSearchInfo.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderSearchInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:12:33.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderDetailViewInfo.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderDetailViewInfo.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderDetailViewInfo.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderDetailViewInfo.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderDetailViewInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:12:30.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\OrderDetail.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\OrderDetail.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:11:40.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\Order.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Sales\\Order.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Sales\\Order.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Sales\\Order.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:11:39.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Partner\\Supplier.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Partner\\Supplier.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Partner\\Supplier.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Partner\\Supplier.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:10:28.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Shipper.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Partner\\Shipper.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Partner\\Shipper.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Partner\\Shipper.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Partner\\Shipper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:10:27.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Partner\\Customer.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Partner\\Customer.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Partner\\Customer.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Partner\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:10:25.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\HR\\Employee.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\HR\\Employee.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\HR\\Employee.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\HR\\Employee.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:10:21.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Province.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\DataDictionary\\Province.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\DataDictionary\\Province.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\DataDictionary\\Province.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\DataDictionary\\Province.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:10:06.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PaginationSearchInput.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PaginationSearchInput.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Common\\PaginationSearchInput.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PaginationSearchInput.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Common\\PaginationSearchInput.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:09:37.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PageItem.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PageItem.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Common\\PageItem.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PageItem.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Common\\PageItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:09:10.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PagedResultBase.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PagedResultBase.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Common\\PagedResultBase.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PagedResultBase.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Common\\PagedResultBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:09:09.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PagedResult.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Common\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Common\\PagedResult.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Common\\PagedResult.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:09:06.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductSearchInput.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\ProductSearchInput.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Catalog\\ProductSearchInput.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\ProductSearchInput.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Catalog\\ProductSearchInput.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:08:33.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductPhoto.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\ProductPhoto.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Catalog\\ProductPhoto.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\ProductPhoto.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Catalog\\ProductPhoto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:08:11.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\ProductAttribute.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Catalog\\ProductAttribute.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\ProductAttribute.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Catalog\\ProductAttribute.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:07:46.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\Product.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Catalog\\Product.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\Product.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Catalog\\Product.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwCYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:07:00.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\Category.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Models\\Catalog\\Category.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Models\\Catalog\\Category.cs",
+              "RelativeToolTip": "SV22T1020446.Models\\Catalog\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:06:29.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProvinceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\ProvinceRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\SQLServer\\ProvinceRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\ProvinceRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\SQLServer\\ProvinceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:06:25.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\SQLServer\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\OrderRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\SQLServer\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:06:25.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\SQLServer\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\EmployeeRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\SQLServer\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:06:24.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\SQLServer\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\CustomerRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\SQLServer\\CustomerRepository.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:06:19.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\SQLServer\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\SQLServer\\CategoryRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\SQLServer\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:06:17.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IUserAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IUserAccountRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\IUserAccountRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IUserAccountRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\IUserAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:05:55.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:05:21.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAwFYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:04:51.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwCsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:04:22.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:03:20.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IDataDictionaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IDataDictionaryRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\IDataDictionaryRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\IDataDictionaryRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\IDataDictionaryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:03:14.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "SV22T1020446.DataLayers\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T05:03:13.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DictionaryDataService.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\DictionaryDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\DictionaryDataService.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\DictionaryDataService.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\DictionaryDataService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:55:52.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "HRDataService.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\HRDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\HRDataService.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\HRDataService.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\HRDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:55:53.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PartnerDataService.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\PartnerDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\PartnerDataService.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\PartnerDataService.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\PartnerDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:55:55.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SalesDataService.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\SalesDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\SalesDataService.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\SalesDataService.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\SalesDataService.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAAAG0BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:55:56.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SecurityDataSerer.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\SecurityDataSerer.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\SecurityDataSerer.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\SecurityDataSerer.cs",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\SecurityDataSerer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:56:01.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SV22T1020446.BusinessLayers.csproj",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj",
+              "RelativeDocumentMoniker": "SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj",
+              "RelativeToolTip": "SV22T1020446.BusinessLayers\\SV22T1020446.BusinessLayers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T04:55:40.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Shop\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SV22T1020446.Shop\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\THIENCHYMTO\\Downloads\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446\\SV22T1020446.Shop\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SV22T1020446.Shop\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:48:06.275Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

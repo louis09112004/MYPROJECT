@@ -1,0 +1,91 @@
+@model ProfileEditViewModel
+@{
+    ViewBag.Title = "Tài khoản";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4"><i class="bi bi-person-circle"></i> Thông tin tài khoản</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+}
+
+<div class="row">
+    <div class="col-md-6 mx-auto">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Cập nhật thông tin cá nhân</h5>
+            </div>
+            <div class="card-body">
+                <form action="/Customer/UpdateProfile" method="post">
+                    @Html.AntiForgeryToken()
+                    
+                    <input type="hidden" name="CustomerID" value="@Model.CustomerID">
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Tên khách hàng <span class="text-danger">*</span></label>
+                        <input type="text" name="CustomerName" class="form-control" value="@Model.CustomerName" required>
+                        @Html.ValidationMessageFor(m => m.CustomerName)
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Tên giao dịch <span class="text-danger">*</span></label>
+                        <input type="text" name="ContactName" class="form-control" value="@Model.ContactName" required>
+                        @Html.ValidationMessageFor(m => m.ContactName)
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Email <span class="text-danger">*</span></label>
+                        <input type="email" name="Email" class="form-control" value="@Model.Email" required>
+                        @Html.ValidationMessageFor(m => m.Email)
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Số điện thoại</label>
+                        <input type="text" name="Phone" class="form-control" value="@Model.Phone">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Địa chỉ</label>
+                        <input type="text" name="Address" class="form-control" value="@Model.Address">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Tỉnh/Thành phố</label>
+                        <select name="Province" class="form-select">
+                            <option value="">-- Chọn tỉnh/thành --</option>
+                            @foreach (var province in SelectListHelper.Provinces())
+                            {
+                                <option value="@province.Value" selected="@(Model.Province == province.Value)">@province.Text</option>
+                            }
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="bi bi-check-circle"></i> Lưu thay đổi
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5 class="mb-0">Thao tác nhanh</h5>
+            </div>
+            <div class="card-body">
+                <a href="/Account/ChangePassword" class="btn btn-outline-primary w-100 mb-2">
+                    <i class="bi bi-key"></i> Đổi mật khẩu
+                </a>
+                <a href="/Order/MyOrders" class="btn btn-outline-secondary w-100">
+                    <i class="bi bi-receipt"></i> Xem lịch sử đơn hàng
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

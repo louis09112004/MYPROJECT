@@ -1,0 +1,41 @@
+using SV22T1020446.Models.Partner;
+
+namespace SV22T1020446.DataLayers.Interfaces
+{
+    /// <summary>
+    /// Định nghĩa các phép xử lý dữ liệu trên Customer
+    /// </summary>
+    public interface ICustomerRepository : IGenericRepository<Customer>
+    {
+        /// <summary>
+        /// Kiểm tra xem một địa chỉ email có hợp lệ hay không?
+        /// </summary>
+        /// <param name="email">Email cần kiểm tra</param>
+        /// <param name="id">
+        /// Nếu id = 0: Kiểm tra email của khách hàng mới.
+        /// Nếu id <> 0: Kiểm tra email đối với khách hàng đã tồn tại
+        /// </param>
+        /// <returns></returns>
+        Task<bool> ValidateEmailAsync(string email, int id = 0);
+
+        /// <summary>
+        /// Xác thực khách hàng bằng email và mật khẩu
+        /// </summary>
+        Task<Customer?> AuthenticateAsync(string email, string passwordHash);
+
+        /// <summary>
+        /// Lấy thông tin khách hàng theo email
+        /// </summary>
+        Task<Customer?> GetByEmailAsync(string email);
+
+        /// <summary>
+        /// Cập nhật mật khẩu khách hàng
+        /// </summary>
+        Task<bool> ChangePasswordAsync(int customerID, string oldPasswordHash, string newPasswordHash);
+
+        /// <summary>
+        /// Thêm khách hàng mới với mật khẩu
+        /// </summary>
+        Task<int> RegisterAsync(Customer customer, string passwordHash);
+    }
+}

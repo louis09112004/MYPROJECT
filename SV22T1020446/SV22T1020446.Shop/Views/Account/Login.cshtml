@@ -1,0 +1,49 @@
+@model LoginViewModel
+@{
+    ViewBag.Title = "Đăng nhập";
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+    var returnUrl = Context.Request.Query["returnUrl"].ToString();
+}
+
+<h2 class="text-center mb-4">Đăng nhập</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+<form action="/Account/Login@(string.IsNullOrEmpty(returnUrl) ? "" : "?returnUrl=" + Uri.EscapeDataString(returnUrl))" method="post">
+    @Html.AntiForgeryToken()
+    @if (!string.IsNullOrEmpty(returnUrl))
+    {
+        <input type="hidden" name="returnUrl" value="@returnUrl" />
+    }
+    
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" name="Email" class="form-control" value="@Model.Email" required />
+        @Html.ValidationMessageFor(m => m.Email)
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Mật khẩu</label>
+        <input type="password" name="Password" class="form-control" required />
+        @Html.ValidationMessageFor(m => m.Password)
+    </div>
+    
+    <div class="mb-3 form-check">
+        <input type="checkbox" name="RememberMe" class="form-check-input" id="rememberMe" />
+        <label class="form-check-label" for="rememberMe">Ghi nhớ đăng nhập</label>
+    </div>
+    
+    @if (ViewBag.ErrorMessage != null)
+    {
+        <div class="alert alert-danger">@ViewBag.ErrorMessage</div>
+    }
+    
+    <button type="submit" class="btn btn-primary w-100">Đăng nhập</button>
+</form>
+
+<div class="text-center mt-3">
+    <p>Chưa có tài khoản? <a href="/Account/Register">Đăng ký ngay</a></p>
+</div>

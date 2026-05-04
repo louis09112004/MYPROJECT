@@ -1,0 +1,191 @@
+@model Order
+@{
+    ViewBag.Title = $"Chi tiết đơn hàng #{Model.OrderID}";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    
+    var statusClass = Model.Status switch
+    {
+        OrderStatusEnum.New => "bg-warning text-dark",
+        OrderStatusEnum.Accepted => "bg-info",
+        OrderStatusEnum.Shipping => "bg-primary",
+        OrderStatusEnum.Completed => "bg-success",
+        OrderStatusEnum.Rejected => "bg-danger",
+        OrderStatusEnum.Cancelled => "bg-secondary",
+        _ => "bg-secondary"
+    };
+    
+    var statusText = Model.Status switch
+    {
+        OrderStatusEnum.New => "Chờ xử lý",
+        OrderStatusEnum.Accepted => "Đã chấp nhận",
+        OrderStatusEnum.Shipping => "Đang giao",
+        OrderStatusEnum.Completed => "Hoàn thành",
+        OrderStatusEnum.Rejected => "Bị từ chối",
+        OrderStatusEnum.Cancelled => "Đã hủy",
+        _ => "Không xác định"
+    };
+    
+    // Calculate total from order details
+    decimal totalAmount = 0;
+    if (ViewBag.OrderDetails != null)
+    {
+        foreach (var item in ViewBag.OrderDetails)
+        {
+            totalAmount += item.Quantity * item.SalePrice;
+        }
+    }
+}
+
+<nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="/">Trang chủ</a></li>
+        <li class="breadcrumb-item"><a href="/Order/MyOrders">Đơn hàng</a></li>
+        <li class="breadcrumb-item active">#@Model.OrderID</li>
+    </ol>
+</nav>
+
+<h2 class="mb-4"><i class="bi bi-receipt"></i> Chi tiết đơn hàng #@Model.OrderID</h2>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="mb-0">Trạng thái đơn hàng</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                    <span class="badge @statusClass fs-6">@statusText</span>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Ngày đặt:</strong> @Model.OrderTime.ToString("dd/MM/yyyy HH:mm")</p>
+                        @if (Model.AcceptTime.HasValue)
+                        {
+                            <p><strong>Ngày duyệt:</strong> @Model.AcceptTime.Value.ToString("dd/MM/yyyy HH:mm")</p>
+                        }
+                    </div>
+                    <div class="col-md-6">
+                        @if (Model.ShippedTime.HasValue)
+                        {
+                            <p><strong>Ngày giao:</strong> @Model.ShippedTime.Value.ToString("dd/MM/yyyy HH:mm")</p>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="mb-0">Địa chỉ giao hàng</h5>
+            </div>
+            <div class="card-body">
+                <p>@Model.DeliveryAddress</p>
+                <p>@Model.DeliveryProvince</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Sản phẩm đã đặt</h5>
+            </div>
+            <div class="card-body">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th class="text-end">Đơn giá</th>
+                            <th class="text-center">Số lượng</th>
+                            <th class="text-end">Thành tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in ViewBag.OrderDetails)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        @if (!string.IsNullOrWhiteSpace(item.Photo))
+                                        {
+                                            <img src="~/images/products/@item.Photo" style="width: 50px; height: 50px; object-fit: cover;" class="me-3 rounded">
+                                        }
+                                        <div>
+                                            <strong>@item.ProductName</strong>
+                                            <br><small class="text-muted">@item.Unit</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="text-end">@item.SalePrice.ToString("N0") đ</td>
+                                <td class="text-center">@item.Quantity</td>
+                                <td class="text-end">@((item.Quantity * item.SalePrice).ToString("N0")) đ</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot class="fw-bold">
+                        <tr>
+                            <td colspan="3" class="text-end">Tổng cộng:</td>
+                            <td class="text-end text-danger">@totalAmount.ToString("N0") đ</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Thao tác</h5>
+            </div>
+            <div class="card-body">
+                @if (Model.Status == OrderStatusEnum.New || Model.Status == OrderStatusEnum.Accepted)
+                {
+                    <button class="btn btn-danger w-100 mb-2" onclick="cancelOrder(@Model.OrderID)">
+                        <i class="bi bi-x-circle"></i> Hủy đơn hàng
+                    </button>
+                }
+                
+                @if (Model.Status == OrderStatusEnum.Shipping)
+                {
+                    <button class="btn btn-success w-100 mb-2" onclick="confirmReceived(@Model.OrderID)">
+                        <i class="bi bi-check-circle"></i> Xác nhận đã nhận hàng
+                    </button>
+                }
+                
+                <a href="/Order/MyOrders" class="btn btn-outline-secondary w-100">
+                    <i class="bi bi-arrow-left"></i> Quay lại danh sách
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function cancelOrder(orderId) {
+            if (confirm('Bạn có chắc muốn hủy đơn hàng này?')) {
+                fetch(`/Order/Cancel/${orderId}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        alert(data.message);
+                        if (data.code > 0) {
+                            location.reload();
+                        }
+                    });
+            }
+        }
+        
+        function confirmReceived(orderId) {
+            if (confirm('Xác nhận đã nhận được hàng?')) {
+                fetch(`/Order/ConfirmReceived/${orderId}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        alert(data.message);
+                        if (data.code > 0) {
+                            location.reload();
+                        }
+                    });
+            }
+        }
+    </script>
+}

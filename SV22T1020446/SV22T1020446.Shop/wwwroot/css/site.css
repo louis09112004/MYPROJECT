@@ -1,0 +1,137 @@
+/* Custom styles for TNP Shop */
+:root {
+    --primary-color: #0d6efd;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* Product Card Styles */
+.product-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-card .card-img-top {
+    transition: opacity 0.2s;
+}
+
+.product-card:hover .card-img-top {
+    opacity: 0.9;
+}
+
+/* Cart Badge */
+#cartBadge {
+    transition: transform 0.2s;
+}
+
+#cartBadge.bump {
+    animation: bump 0.3s ease;
+}
+
+@keyframes bump {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+/* Pagination Styles */
+.pagination {
+    margin: 20px 0;
+}
+
+.pagination .page-link {
+    color: var(--primary-color);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Toast Notification */
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.toast {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Loading Spinner */
+#loadingSpinner {
+    position: relative;
+    z-index: 100;
+}
+
+/* Form Styles */
+.form-label {
+    font-weight: 500;
+}
+
+/* Card Header */
+.card-header.bg-primary,
+.card-header.bg-success,
+.card-header.bg-danger {
+    color: white;
+}
+
+/* Table Styles */
+.table th {
+    font-weight: 600;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .product-card {
+        margin-bottom: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0;
+}
+
+.breadcrumb-item a {
+    text-decoration: none;
+}
+
+/* Quantity Input */
+.quantity-input {
+    max-width: 60px;
+}

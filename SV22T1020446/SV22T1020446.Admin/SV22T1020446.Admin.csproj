@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<OutputType>Exe</OutputType>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\SV22T1020446.BusinessLayers\SV22T1020446.BusinessLayers.csproj" />
+		<ProjectReference Include="..\SV22T1020446.DataLayers\SV22T1020446.DataLayers.csproj" />
+		<ProjectReference Include="..\SV22T1020446.Models\SV22T1020446.Models.csproj" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,93 @@
+@model Product
+@{
+    ViewBag.Title = Model.ProductName;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="/">Trang chủ</a></li>
+        <li class="breadcrumb-item"><a href="/Home/Search">Sản phẩm</a></li>
+        <li class="breadcrumb-item active">@Model.ProductName</li>
+    </ol>
+</nav>
+
+<div class="row">
+    <div class="col-md-6">
+        @if (!string.IsNullOrWhiteSpace(Model.Photo))
+        {
+            <img src="~/images/products/@Model.Photo" class="img-fluid rounded" alt="@Model.ProductName">
+        }
+        else
+        {
+            <div class="bg-light rounded d-flex align-items-center justify-content-center" style="height: 400px;">
+                <i class="bi bi-image text-muted" style="font-size: 8rem;"></i>
+            </div>
+        }
+    </div>
+    <div class="col-md-6">
+        <h1 class="mb-3">@Model.ProductName</h1>
+        <p class="text-muted">@Model.Unit</p>
+        
+        <h2 class="text-danger mb-4">@Model.Price.ToString("N0") đ</h2>
+        
+        @if (Model.IsSelling)
+        {
+            <span class="badge bg-success mb-3">Còn hàng</span>
+        }
+        else
+        {
+            <span class="badge bg-secondary mb-3">Hết hàng</span>
+        }
+        
+        <div class="mb-3">
+            <label class="form-label">Số lượng:</label>
+            <div class="input-group" style="width: 150px;">
+                <button class="btn btn-outline-secondary" type="button" onclick="decreaseQuantity()">-</button>
+                <input type="number" id="quantity" class="form-control text-center" value="1" min="1">
+                <button class="btn btn-outline-secondary" type="button" onclick="increaseQuantity()">+</button>
+            </div>
+        </div>
+        
+        @if (Model.IsSelling)
+        {
+            <button class="btn btn-primary btn-lg" onclick="addToCartWithQuantity()">
+                <i class="bi bi-cart-plus"></i> Thêm vào giỏ hàng
+            </button>
+        }
+        else
+        {
+            <button class="btn btn-secondary btn-lg" disabled>
+                <i class="bi bi-x-circle"></i> Sản phẩm hết hàng
+            </button>
+        }
+        
+        @if (!string.IsNullOrWhiteSpace(Model.ProductDescription))
+        {
+            <hr class="my-4">
+            <h4>Mô tả sản phẩm</h4>
+            <p>@Model.ProductDescription</p>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function increaseQuantity() {
+            var input = document.getElementById('quantity');
+            var value = parseInt(input.value) || 1;
+            input.value = value + 1;
+        }
+        
+        function decreaseQuantity() {
+            var input = document.getElementById('quantity');
+            var value = parseInt(input.value) || 1;
+            if (value > 1) input.value = value - 1;
+        }
+        
+        function addToCartWithQuantity() {
+            var quantity = parseInt(document.getElementById('quantity').value) || 1;
+            addToCart(@Model.ProductID, quantity);
+        }
+    </script>
+}

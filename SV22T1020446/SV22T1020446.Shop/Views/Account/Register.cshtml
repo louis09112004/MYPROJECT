@@ -1,0 +1,68 @@
+@model CustomerRegisterViewModel
+@{
+    ViewBag.Title = "Đăng ký";
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+}
+
+<h2 class="text-center mb-4">Đăng ký tài khoản</h2>
+
+<form action="/Account/Register" method="post">
+    @Html.AntiForgeryToken()
+    
+    <div class="mb-3">
+        <label class="form-label">Tên khách hàng <span class="text-danger">*</span></label>
+        <input type="text" name="CustomerName" class="form-control" value="@Model.CustomerName" required />
+        @Html.ValidationMessageFor(m => m.CustomerName)
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Tên giao dịch <span class="text-danger">*</span></label>
+        <input type="text" name="ContactName" class="form-control" value="@Model.ContactName" required />
+        @Html.ValidationMessageFor(m => m.ContactName)
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Email <span class="text-danger">*</span></label>
+        <input type="email" name="Email" class="form-control" value="@Model.Email" required />
+        @Html.ValidationMessageFor(m => m.Email)
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Mật khẩu <span class="text-danger">*</span></label>
+        <input type="password" name="Password" class="form-control" required />
+        @Html.ValidationMessageFor(m => m.Password)
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Xác nhận mật khẩu <span class="text-danger">*</span></label>
+        <input type="password" name="ConfirmPassword" class="form-control" required />
+        @Html.ValidationMessageFor(m => m.ConfirmPassword)
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Số điện thoại</label>
+        <input type="text" name="Phone" class="form-control" value="@Model.Phone" />
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Địa chỉ</label>
+        <input type="text" name="Address" class="form-control" value="@Model.Address" />
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-label">Tỉnh/Thành phố</label>
+        <select name="Province" class="form-select">
+            <option value="">-- Chọn tỉnh/thành --</option>
+            @foreach (var province in SelectListHelper.Provinces())
+            {
+                <option value="@province.Value" selected="@(Model.Province == province.Value)">@province.Text</option>
+            }
+        </select>
+    </div>
+    
+    <button type="submit" class="btn btn-primary w-100">Đăng ký</button>
+</form>
+
+<div class="text-center mt-3">
+    <p>Đã có tài khoản? <a href="/Account/Login">Đăng nhập ngay</a></p>
+</div>

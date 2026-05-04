@@ -1,0 +1,200 @@
+@model List<OrderDetailViewInfo>
+@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4"><i class="bi bi-credit-card"></i> Thanh toán</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-warning">@TempData["Message"]</div>
+}
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"><i class="bi bi-truck"></i> Thông tin giao hàng</h5>
+            </div>
+            <div class="card-body">
+                @if (ViewBag.Customer != null)
+                {
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Họ tên</label>
+                            <input type="text" class="form-control" value="@ViewBag.Customer.CustomerName" readonly>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" value="@ViewBag.Customer.Email" readonly>
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Điện thoại</label>
+                            <input type="text" class="form-control" value="@ViewBag.Customer.Phone" readonly>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Tỉnh/Thành phố <span class="text-danger">*</span></label>
+                            <select id="deliveryProvince" class="form-select" required>
+                                <option value="">-- Chọn tỉnh/thành --</option>
+                                @foreach (var province in SelectListHelper.Provinces())
+                                {
+                                    <option value="@province.Value" selected="@(ViewBag.Customer.Province == province.Value)">@province.Text</option>
+                                }
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Địa chỉ giao hàng <span class="text-danger">*</span></label>
+                        <textarea id="deliveryAddress" class="form-control" rows="2" placeholder="Số nhà, đường, phường/xã...">@ViewBag.Customer.Address</textarea>
+                    </div>
+                }
+                else
+                {
+                    <div class="mb-3">
+                        <label class="form-label">Địa chỉ giao hàng <span class="text-danger">*</span></label>
+                        <textarea id="deliveryAddress" class="form-control" rows="2" placeholder="Số nhà, đường, phường/xã..." required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Tỉnh/Thành phố <span class="text-danger">*</span></label>
+                        <select id="deliveryProvince" class="form-select" required>
+                            <option value="">-- Chọn tỉnh/thành --</option>
+                            @foreach (var province in SelectListHelper.Provinces())
+                            {
+                                <option value="@province.Value">@province.Text</option>
+                            }
+                        </select>
+                    </div>
+                }
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"><i class="bi bi-cart3"></i> Sản phẩm đã chọn</h5>
+            </div>
+            <div class="card-body">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th class="text-end">Đơn giá</th>
+                            <th class="text-center">SL</th>
+                            <th class="text-end">Thành tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>@item.ProductName</td>
+                                <td class="text-end">@item.SalePrice.ToString("N0") đ</td>
+                                <td class="text-center">@item.Quantity</td>
+                                <td class="text-end">@((item.Quantity * item.SalePrice).ToString("N0")) đ</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot class="fw-bold">
+                        <tr>
+                            <td colspan="3" class="text-end">Tổng cộng:</td>
+                            <td class="text-end text-danger">@Model.Sum(m => m.Quantity * m.SalePrice).ToString("N0") đ</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">Xác nhận đặt hàng</h5>
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Phương thức thanh toán</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="paymentMethod" id="cod" value="cod" checked>
+                        <label class="form-check-label" for="cod">
+                            <i class="bi bi-cash-coin"></i> Thanh toán khi nhận hàng (COD)
+                        </label>
+                    </div>
+                </div>
+                
+                <hr>
+                
+                <table class="table table-borderless">
+                    <tr>
+                        <td>Tạm tính:</td>
+                        <td class="text-end">@Model.Sum(m => m.Quantity * m.SalePrice).ToString("N0") đ</td>
+                    </tr>
+                    <tr>
+                        <td>Phí vận chuyển:</td>
+                        <td class="text-end text-success">Miễn phí</td>
+                    </tr>
+                    <tr class="fs-5">
+                        <td><strong>Tổng cộng:</strong></td>
+                        <td class="text-end text-danger fw-bold">@Model.Sum(m => m.Quantity * m.SalePrice).ToString("N0") đ</td>
+                    </tr>
+                </table>
+                
+                <button type="button" class="btn btn-success w-100 btn-lg" onclick="placeOrder()">
+                    <i class="bi bi-bag-check"></i> Đặt hàng ngay
+                </button>
+                
+                <a href="/Cart" class="btn btn-outline-secondary w-100 mt-2">
+                    <i class="bi bi-arrow-left"></i> Quay lại giỏ hàng
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function placeOrder() {
+            var deliveryAddress = document.getElementById('deliveryAddress').value.trim();
+            var deliveryProvince = document.getElementById('deliveryProvince').value;
+            
+            if (!deliveryAddress) {
+                alert('Vui lòng nhập địa chỉ giao hàng');
+                return;
+            }
+            
+            if (!deliveryProvince) {
+                alert('Vui lòng chọn tỉnh/thành giao hàng');
+                return;
+            }
+            
+            var btn = event.target;
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Đang xử lý...';
+            
+            fetch('/Order/PlaceOrder', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: `deliveryAddress=${encodeURIComponent(deliveryAddress)}&deliveryProvince=${encodeURIComponent(deliveryProvince)}`
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.code > 0) {
+                    alert(data.message);
+                    window.location.href = '/Order/OrderDetail/' + data.code;
+                } else {
+                    alert(data.message);
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="bi bi-bag-check"></i> Đặt hàng ngay';
+                }
+            })
+            .catch(error => {
+                alert('Có lỗi xảy ra. Vui lòng thử lại.');
+                btn.disabled = false;
+                btn.innerHTML = '<i class="bi bi-bag-check"></i> Đặt hàng ngay';
+            });
+        }
+    </script>
+}

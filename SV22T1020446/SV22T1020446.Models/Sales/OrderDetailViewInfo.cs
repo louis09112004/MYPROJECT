@@ -1,0 +1,23 @@
+﻿namespace SV22T1020446.Models.Sales
+{
+    /// <summary>
+    /// DTO hiển thị thông tin chi tiết của một mặt hàng trong đơn hàng
+    /// </summary>
+    public class OrderDetailViewInfo : OrderDetail
+    {
+        /// <summary>
+        /// Tên mặt hàng
+        /// </summary>
+        public string ProductName { get; set; } = "";
+
+        /// <summary>
+        /// Đơn vị tính
+        /// </summary>
+        public string Unit { get; set; } = "";
+
+        /// <summary>
+        /// Tên file ảnh
+        /// </summary>
+        public string Photo { get; set; } = "";
+    }
+}
